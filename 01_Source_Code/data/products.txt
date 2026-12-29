@@ -1,0 +1,30 @@
+101
+Microsoft 365
+Productivity
+Business email, Teams meetings and shared documents.
+1
+102
+Dynamics 365 Business Central
+ERP
+Accounting, purchases, sales and inventory software.
+1
+103
+Dynamics 365 Sales
+CRM
+Manage leads, sales opportunities and follow-ups.
+1
+104
+Azure Cloud Services
+Cloud
+Cloud hosting and infrastructure for business systems.
+1
+105
+Custom Software Development
+Development
+Software designed for specific business needs.
+1
+106
+IT Consulting and Support
+Consulting
+Technical advice, migration and ongoing support.
+1

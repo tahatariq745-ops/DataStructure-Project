@@ -1,0 +1,27 @@
+1001
+2
+0
+Custom Software Request
+Muhammad Taha
+03270576727
+Shop system with Inventory management system
+
+1
+1002
+2
+0
+Custom Software Request
+Muhammad Taha
+0327 0576727
+Library management system for university.
+
+1
+1003
+2
+0
+Custom Software Request
+Taha
+0327-0576727
+Library management system for University.
+
+1
